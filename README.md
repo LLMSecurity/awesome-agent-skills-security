@@ -720,7 +720,6 @@ AI agents increasingly use external tools, plugins, and skills to interact with 
 | **[DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner)** | Open-source scanner for MCP servers that traces tool inputs to command, file and network sinks in source code and npm/PyPI packages, checks authentication on live servers, flags poisoned tool descriptions, and reports coverage gaps | [![GitHub](https://img.shields.io/github/stars/devlab-group/mcp-scanner)](https://github.com/devlab-group/mcp-scanner) |
 | **[AgentTaint](https://github.com/Marouane2005/AgentTaint)** | Apache-2.0 stdio proxy for MCP that traces where each tool call's sensitive arguments (recipient, URL, path, command) came from, including content returned by earlier tool calls, and returns ALLOW, CONFIRM or BLOCK from a Cedar policy; research release, stdio only | [![GitHub](https://img.shields.io/github/stars/Marouane2005/AgentTaint)](https://github.com/Marouane2005/AgentTaint) |
 
-
 ## Agent Skill Specifications
 
 | Specification | Org | Focus |
