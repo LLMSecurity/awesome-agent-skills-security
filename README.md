@@ -593,6 +593,7 @@ AI agents increasingly use external tools, plugins, and skills to interact with 
 | **[Skill-Inject](https://www.skill-inject.com/)** | Skill file attacks | Multi-scenario | [Schmotz et al.](https://arxiv.org/abs/2602.20156) |
 | **[NAAMSE](https://arxiv.org/abs/2602.07391)** | Evolutionary agent security eval | Adaptive red-teaming | [Pai et al.](https://arxiv.org/abs/2602.07391) |
 | **[AgentHarm](https://arxiv.org/abs/2410.09024)** | Agent misuse | 110 behaviors, 440 variants | [Andriushchenko et al.](https://arxiv.org/abs/2410.09024) |
+| **[Starlight Arena](https://compete.parsewave.ai/starlight-arena/?ref=kuppandi)** | Live tool-using enterprise AI agent red-teaming | 120 scenarios, 25k+ human runs | [Parsewave](https://compete.parsewave.ai/starlight-arena/?ref=kuppandi) |
 | **[SkillGuard Dataset](https://github.com/LLMSecurity/skillguard)** | Malicious skill detection | 157 malicious skills | [Liu et al.](https://github.com/LLMSecurity/skillguard) |
 | **[WIPI](https://arxiv.org/abs/2402.16965)** | Web-based indirect injection | Multi-scenario | [Liu et al.](https://arxiv.org/abs/2402.16965) |
 | **[DUMA-Bench](https://arxiv.org/abs/2609.24662)** | Dual-control agent security (8 vuln classes) | 8 domains, 14 models | [Aleksandrov et al.](https://arxiv.org/abs/2609.24662) |
