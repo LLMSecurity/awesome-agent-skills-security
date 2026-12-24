@@ -742,6 +742,8 @@ AI agents increasingly use external tools, plugins, and skills to interact with 
 | **[RugSnare](https://github.com/Paraphern/rugsnare)** | CLI and stdio/HTTP proxy for pinning reviewed MCP tool definitions, detecting contract changes in CI and quarantining changed tools pending review | [![GitHub](https://img.shields.io/github/stars/Paraphern/rugsnare)](https://github.com/Paraphern/rugsnare) |
 | **[txguard](https://github.com/aniketatgithub/txguard)** | Flight recorder for AI agents: mutating tool calls are journaled outside the workspace before they happen, deterministic policy checks gate destructive shell commands, and verified undo restores the before-state while refusing to clobber later edits | [![GitHub](https://img.shields.io/github/stars/aniketatgithub/txguard)](https://github.com/aniketatgithub/txguard) |
 | **[Sovereign MCP Auditor](https://github.com/ShatteredSovereign/sovereign-mcp-auditor)** | VS Code and Cursor extension that logs MCP traffic through a local stdio proxy with latency and errors per server, warns on changed or poisoned tool definitions, and pattern-scans local MCP server source, with a read-only CLI scan that reads the MCP configs of eight agent harnesses and outputs JSON or SARIF | [![GitHub](https://img.shields.io/github/stars/ShatteredSovereign/sovereign-mcp-auditor)](https://github.com/ShatteredSovereign/sovereign-mcp-auditor) |
+| **[AgentVault](https://github.com/ofraMesseJ/AgentVault)** | Zero-dependency Python sandbox runtime for AI agents enforcing spend limits, domain/tool allowlists, and MCP containment | [![GitHub](https://img.shields.io/github/stars/ofraMesseJ/AgentVault)](https://github.com/ofraMesseJ/AgentVault) |
+
 
 ## Agent Skill Specifications
 
