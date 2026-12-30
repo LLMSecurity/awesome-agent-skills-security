@@ -793,6 +793,7 @@ AI agents increasingly use external tools, plugins, and skills to interact with 
 - **[awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts)** — Prompt engineering (includes adversarial examples).
 - **[awesome-ml-for-cybersecurity](https://github.com/jivoi/awesome-ml-for-cybersecurity)** — ML applied to cybersecurity.
 - **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)** — MCP server ecosystem (attack surface reference).
+- **[awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security)** — MCP security papers, incident write-ups, scanners, gateways and vulnerable labs.
 - **[awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)** — AI agent frameworks and projects.
 
 ## Contributing
